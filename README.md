@@ -1,7 +1,8 @@
 # Projet DB Abinaya, Sirine, Shaima
 Projet de base de données réalisé dans le cadre de notre travail.
 # MCD
-<img width="813" height="813" alt="image" src="https://github.com/user-attachments/assets/f66bf002-a6cf-464b-ad39-6812acf8c4cc" />
+![MCD du projet CTF](MCD.svg)
+
 Pour la conception du MCD, nous avons fait plusieurs choix afin de respecter les règles du sujet :
 
 Création de l'entité tentative : utiliser une entité tentative reliée à joueur et epreuve au lieu d'une association avec attributs permet d'autoriser un joueur à soumettre plusieurs flags pour la même épreuve sans bloquer la clé primaire.
