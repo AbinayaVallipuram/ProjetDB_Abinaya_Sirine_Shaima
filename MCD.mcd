@@ -1,0 +1,24 @@
+diriger, 11 equipe, 01 joueur
+joueur: id_joueur, pseudo, email, mdp_hash, date_inscription, pays
+effectuer, 0n joueur, 11 tentative
+tentative: id_tentative, date_heure, flag_propose, resultat
+
+appartenir, 01 joueur, 15 equipe: date_adhesion
+equipe: id_equipe, nom_equipe
+inscrire, 0n equipe, 0n evenement: date_inscription
+concerner, 11 tentative, 0n epreuve
+
+debloquer, 0n equipe, 0n indice: date_deblocage
+disqualifier, 0n organisateur, 0n equipe, 0n evenement: date_disqualification, motif
+evenement: id_evenement, nom_event, description, date_debut, date_fin
+epreuve: id_epreuve, titre, enonce, difficulte, points, flag_hash
+
+indice: id_indice, texte_indice, cout_points
+organisateur: id_organisateur, pseudo, email, mdp_hash, date_inscription, pays
+creer_event, 0n organisateur, 11 evenement
+appartenir_event, 1n evenement, 11 epreuve
+
+avoir_indice, 0n epreuve, 11 indice
+creer_epreuve, 0n organisateur, 11 epreuve
+relever_de, 11 epreuve, 0n domaine
+domaine: nom_domaine
